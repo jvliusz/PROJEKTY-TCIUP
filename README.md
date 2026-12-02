@@ -1,6 +1,8 @@
 # PROJEKTY-TCIUP
-Wszystkie projekty wykonywane w ramach laboratoriów z techniki cyfrowej. Program AMD Vivado, język Verilog.
+Projekty zrealizowane w ramach laboratoriów z techniki cyfrowej w środowisku AMD Vivado z wykorzystaniem języka Verilog.
+Wszystkie układy zostały uruchomione i przetestowane na układzie FPGA Xilinx Artix-7 (płytka Digilent Nexys A7-100T).
 
+Tematyka:
 1. Układy kombinacyjne i arytmetyczne
 2. Liczniki i rejestry
 3. Automaty
