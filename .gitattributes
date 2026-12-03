@@ -1,2 +1,2 @@
-*.tcl linguist-generated
-*.xdc linguist-generated
+*.tcl linguist-vendored
+*.xdc linguist-vendored
