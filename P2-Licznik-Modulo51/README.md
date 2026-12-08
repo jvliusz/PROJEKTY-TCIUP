@@ -1,4 +1,4 @@
-Tematyka drugiego projekty to liczniki i rejestry, mój projekt to: Licznik synchroniczny zliczający w górę i dół (dodatkowe wejście Up) modulo 51 (n=5-
+Tematyka drugiego projekty to liczniki i rejestry, mój projekt to licznik synchroniczny zliczający w górę i dół (dodatkowe wejście Up) modulo 51 (n=5-
 63) pracujący w kodzie binarnym z wpisem synchronicznym L i zezwoleniem zegara
 
 Wykorzystywany sprzęt i oprogramowanie • Vivado • Platforma Digilent Nexys A7
